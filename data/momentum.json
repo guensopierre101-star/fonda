@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T14:01:04Z",
+  "generated_at_utc": "2026-12-16T08:39:08Z",
   "source": "ECB euro foreign exchange reference rates (daily)",
   "lookback_observations": 20,
-  "from_date": "2026-11-16",
-  "to_date": "2026-12-14",
+  "from_date": "2026-11-17",
+  "to_date": "2026-12-15",
   "coverage": {
     "total": 8,
     "verified": 8,
@@ -14,42 +14,42 @@
     {
       "currency": "EUR",
       "change_pct_vs_eur": 0.0,
-      "momentum": -0.254
+      "momentum": -0.075
     },
     {
       "currency": "USD",
-      "change_pct_vs_eur": 2.418,
-      "momentum": 2.164
+      "change_pct_vs_eur": 2.385,
+      "momentum": 2.31
     },
     {
       "currency": "GBP",
-      "change_pct_vs_eur": -0.105,
-      "momentum": -0.359
+      "change_pct_vs_eur": -0.454,
+      "momentum": -0.53
     },
     {
       "currency": "JPY",
-      "change_pct_vs_eur": 0.982,
-      "momentum": 0.728
+      "change_pct_vs_eur": 0.65,
+      "momentum": 0.574
     },
     {
       "currency": "CAD",
-      "change_pct_vs_eur": 1.464,
-      "momentum": 1.21
+      "change_pct_vs_eur": 1.382,
+      "momentum": 1.306
     },
     {
       "currency": "AUD",
-      "change_pct_vs_eur": -1.701,
-      "momentum": -1.955
+      "change_pct_vs_eur": -2.071,
+      "momentum": -2.146
     },
     {
       "currency": "NZD",
-      "change_pct_vs_eur": -0.359,
-      "momentum": -0.613
+      "change_pct_vs_eur": -0.344,
+      "momentum": -0.42
     },
     {
       "currency": "CHF",
-      "change_pct_vs_eur": -0.666,
-      "momentum": -0.92
+      "change_pct_vs_eur": -0.944,
+      "momentum": -1.02
     }
   ],
   "errors": []
