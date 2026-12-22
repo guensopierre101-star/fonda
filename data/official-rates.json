@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T14:10:54Z",
+  "generated_at_utc": "2026-12-22T23:12:16Z",
   "note": "Only validated observations are listed. Missing currencies appear in source_errors. bias = direction of the policy rate over ~6 months (hawkish: +0.25 or more, dovish: -0.25 or less), not the tone of central bank statements.",
   "coverage": {
     "total_currencies": 8,
@@ -74,7 +74,7 @@
       "central_bank": "Reserve Bank of Australia",
       "indicator": "Cash rate target",
       "value_percent": 4.85,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "source_url": "https://www.rba.gov.au/statistics/cash-rate/",
       "origin": "RBA statistical table F1 (daily)",
       "value_6m_ago": 4.35,
