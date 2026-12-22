@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T15:33:42Z",
+  "generated_at_utc": "2026-12-22T00:42:07Z",
   "note": "Only validated observations are listed. Missing currencies appear in source_errors. bias = direction of the policy rate over ~6 months (hawkish: +0.25 or more, dovish: -0.25 or less), not the tone of central bank statements.",
   "coverage": {
     "total_currencies": 8,
@@ -25,12 +25,13 @@
       "central_bank": "European Central Bank",
       "indicator": "Deposit facility rate",
       "value_percent": 2.5,
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-22",
       "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
       "origin": "ECB Data Portal",
-      "value_6m_ago": 2.25,
-      "change_6m": 0.25,
-      "bias": "hawkish"
+      "value_6m_ago": null,
+      "change_6m": null,
+      "bias": null,
+      "history_error": "TimeoutError: The read operation timed out"
     },
     {
       "currency": "CAD",
@@ -73,7 +74,7 @@
       "central_bank": "Reserve Bank of Australia",
       "indicator": "Cash rate target",
       "value_percent": 4.85,
-      "observation_date": "2026-12-18",
+      "observation_date": "2026-12-21",
       "source_url": "https://www.rba.gov.au/statistics/cash-rate/",
       "origin": "RBA statistical table F1 (daily)",
       "value_6m_ago": 4.35,
