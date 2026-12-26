@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T13:15:36Z",
+  "generated_at_utc": "2026-12-26T21:56:18Z",
   "source": "ECB euro foreign exchange reference rates (daily)",
   "lookback_observations": 20,
   "from_date": "2026-11-26",
