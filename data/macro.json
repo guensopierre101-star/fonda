@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-31T19:54:56Z",
+  "generated_at_utc": "2027-01-01T07:02:22Z",
   "source": "IMF World Economic Outlook via DataMapper API (annual; current year = IMF estimate)",
-  "year": 2026,
+  "year": 2027,
   "coverage": {
     "total": 8,
     "verified": 8,
@@ -13,15 +13,15 @@
       "currency": "USD",
       "imf_code": "USA",
       "inflation": {
-        "year": 2026,
-        "value": 3.6,
-        "previous_year": 2025,
-        "previous_value": 2.7
+        "year": 2027,
+        "value": 2.8,
+        "previous_year": 2026,
+        "previous_value": 3.6
       },
       "gdp_growth": {
-        "year": 2026,
+        "year": 2027,
         "value": 2.3,
-        "previous_year": 2025,
+        "previous_year": 2026,
         "previous_value": 2.3
       }
     },
@@ -29,112 +29,112 @@
       "currency": "EUR",
       "imf_code": "EURO",
       "inflation": {
-        "year": 2026,
-        "value": 3.1,
-        "previous_year": 2025,
-        "previous_value": 2.1
+        "year": 2027,
+        "value": 2.8,
+        "previous_year": 2026,
+        "previous_value": 3.1
       },
       "gdp_growth": {
-        "year": 2026,
-        "value": 1.1,
-        "previous_year": 2025,
-        "previous_value": 1.2
+        "year": 2027,
+        "value": 1.2,
+        "previous_year": 2026,
+        "previous_value": 1.1
       }
     },
     {
       "currency": "GBP",
       "imf_code": "GBR",
       "inflation": {
-        "year": 2026,
-        "value": 3.3,
-        "previous_year": 2025,
-        "previous_value": 3.4
+        "year": 2027,
+        "value": 2.8,
+        "previous_year": 2026,
+        "previous_value": 3.3
       },
       "gdp_growth": {
-        "year": 2026,
-        "value": 1.3,
-        "previous_year": 2025,
-        "previous_value": 1.2
+        "year": 2027,
+        "value": 1.2,
+        "previous_year": 2026,
+        "previous_value": 1.3
       }
     },
     {
       "currency": "JPY",
       "imf_code": "JPN",
       "inflation": {
-        "year": 2026,
-        "value": 2.0,
-        "previous_year": 2025,
-        "previous_value": 3.2
+        "year": 2027,
+        "value": 2.6,
+        "previous_year": 2026,
+        "previous_value": 2.0
       },
       "gdp_growth": {
-        "year": 2026,
+        "year": 2027,
         "value": 0.7,
-        "previous_year": 2025,
-        "previous_value": 1.2
+        "previous_year": 2026,
+        "previous_value": 0.7
       }
     },
     {
       "currency": "CAD",
       "imf_code": "CAN",
       "inflation": {
-        "year": 2026,
-        "value": 2.8,
-        "previous_year": 2025,
-        "previous_value": 2.1
+        "year": 2027,
+        "value": 2.4,
+        "previous_year": 2026,
+        "previous_value": 2.8
       },
       "gdp_growth": {
-        "year": 2026,
-        "value": 1.1,
-        "previous_year": 2025,
-        "previous_value": 1.9
+        "year": 2027,
+        "value": 1.7,
+        "previous_year": 2026,
+        "previous_value": 1.1
       }
     },
     {
       "currency": "AUD",
       "imf_code": "AUS",
       "inflation": {
-        "year": 2026,
-        "value": 3.9,
-        "previous_year": 2025,
-        "previous_value": 2.8
+        "year": 2027,
+        "value": 3.1,
+        "previous_year": 2026,
+        "previous_value": 3.9
       },
       "gdp_growth": {
-        "year": 2026,
-        "value": 1.9,
-        "previous_year": 2025,
-        "previous_value": 2.0
+        "year": 2027,
+        "value": 1.6,
+        "previous_year": 2026,
+        "previous_value": 1.9
       }
     },
     {
       "currency": "NZD",
       "imf_code": "NZL",
       "inflation": {
-        "year": 2026,
-        "value": 4.1,
-        "previous_year": 2025,
-        "previous_value": 2.8
+        "year": 2027,
+        "value": 2.8,
+        "previous_year": 2026,
+        "previous_value": 4.1
       },
       "gdp_growth": {
-        "year": 2026,
-        "value": 2.0,
-        "previous_year": 2025,
-        "previous_value": 0.3
+        "year": 2027,
+        "value": 2.6,
+        "previous_year": 2026,
+        "previous_value": 2.0
       }
     },
     {
       "currency": "CHF",
       "imf_code": "CHE",
       "inflation": {
-        "year": 2026,
-        "value": 0.7,
-        "previous_year": 2025,
-        "previous_value": 0.2
+        "year": 2027,
+        "value": 0.8,
+        "previous_year": 2026,
+        "previous_value": 0.7
       },
       "gdp_growth": {
-        "year": 2026,
-        "value": 1.9,
-        "previous_year": 2025,
-        "previous_value": 1.6
+        "year": 2027,
+        "value": 1.2,
+        "previous_year": 2026,
+        "previous_value": 1.9
       }
     }
   ],
